@@ -1,4 +1,4 @@
-# LinkedIn Job Scraper & Market Research Pipeline
+# LinkedIn Job Scraper & Market Research
 
 A lightweight workflow combining a custom Chrome extension and [Orange Data Mining](https://orangedatamining.com/) to scrape LinkedIn job postings, deduplicate and filter roles by keyword criteria, extract structured **Job Responsibilities** and **Job Requirements** using rule-based matching + a local LLM (`Qwen2.5:1.5b` via Ollama), and generate TF-IDF / Word Cloud visualizations for CV optimization.
 
